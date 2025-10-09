@@ -22,24 +22,61 @@ API para gerenciamento de eventos culturais, construída com **.NET**, **MongoDB
 
 ## Rodando o projeto 🚀
 
-1. Clone o repositório:
+### 1. Clone o repositório:
 
 ```bash
 git clone  https://github.com/codecrazes/CP_5.NET.git
 cd CP_5.NET
 ```
-2. Certifique-se de que o MongoDB está rodando localmente na porta padrão 27017.
+### 2. Certifique-se de que o MongoDB está rodando localmente na porta padrão 27017.
 
-3. Abra o projeto no Visual Studio.
+### 3. Abra o projeto no Visual Studio.
 
-4. Execute o projeto:
+### 4. Inserindo o usuário no MongoDB 💾
+Se você está rodando MongoDB localmente, abra o terminal mongosh e execute:
+
+```bash
+use GestaoEventosDB
+
+db.Usuarios.insertOne({
+  username: "admin",
+  senha: "123456"
+})
+```
+
+### 5. Execute o projeto:
    
-   ```bash
-   Dotnet run
-   ```
+```bash
+Dotnet run
+```
    
-5.  Acesse o Swagger para testar os endpoints:
+### 6.  Acesse o Swagger para testar os endpoints:
 🌐 http://localhost:5097/swagger/index.html
+
+### Usuário de teste 👤
+
+Usuário: admin
+
+Senha: 123456
+
+### Testando a API 🔧
+
+🔹 Insira o usuário no MongoDB (como mostrado acima).
+
+🔹 Use o JSON de login no Swagger.
+
+🔹 Copie o token JWT gerado.
+
+🔹 Clique em Authorize no Swagger e cole o token com o prefixo Bearer:
+
+```bash
+Bearer {seu_token_aqui}
+```
+
+
+
+
+
 
 
    

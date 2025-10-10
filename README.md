@@ -73,6 +73,44 @@ Senha: 123456
 Bearer {seu_token_aqui}
 ```
 
+## JSON para teste
+
+### 1️⃣ Login
+
+```json
+{
+  "username": "admin",
+  "senha": "123456"
+}
+```
+
+### 2️⃣ Criar um evento
+
+```json
+{
+  "titulo": "Festival de Música",
+  "descricao": "Festival de música ao vivo com bandas locais.",
+  "data": "2025-10-20T19:00:00Z",
+  "local": "Praça Central",
+  "categoria": "Música",
+  "capacidadeMaxima": 50,
+  "dataCriacao": "2025-10-09T12:00:00Z"
+}
+```
+
+### 3️⃣ Alterar/Atualizar evento
+
+```json
+{
+  "titulo": "Festival de Música Atualizado",
+  "descricao": "Festival atualizado com novas bandas.",
+  "data": "2025-10-21T19:00:00Z",
+  "local": "Praça Central",
+  "categoria": "Música",
+  "capacidadeMaxima": 600
+}
+```
+
 
 
 

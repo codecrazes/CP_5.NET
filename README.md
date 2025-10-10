@@ -53,12 +53,6 @@ Dotnet run
 ### 6.  Acesse o Swagger para testar os endpoints:
 🌐 http://localhost:5097/swagger/index.html
 
-### Usuário de teste 👤
-
-Usuário: admin
-
-Senha: 123456
-
 ### Testando a API 🔧
 
 🔹 Insira o usuário no MongoDB (como mostrado acima).
